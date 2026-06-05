@@ -1,0 +1,20 @@
+GİZLİLİK POLİTİKASI
+
+Son güncelleme: 05 Haziran 2026
+
+Ben Erkan İnce olarak, "Duy Beni" uygulamasını ("Uygulama") reklamsız ve internet bağlantısı gerektirmeden kullanıma sunuyorum.
+
+1. VERİ TOPLANMAMASI
+Bu Uygulama; konum, kişisel kimlik bilgileri (isim, e-posta), cihaz tanımlayıcıları veya kullanım istatistikleri gibi hiçbir kişisel veriyi toplamaz, saklamaz veya işlemez. Uygulama tamamen çevrimdışı (offline) çalışır.
+
+2. İNTERNET BAĞLANTISI
+Uygulama çalışması için internet bağlantısına ihtiyaç duymaz. Bu nedenle, uygulama içinde hiçbir veri harici bir sunucuya aktarılmaz.
+
+3. ÜÇÜNCÜ TARAF HİZMETLERİ
+Uygulama, herhangi bir üçüncü taraf analiz, reklam veya kullanıcı takip hizmeti (Google Analytics, Firebase, Admob vb.) kullanmamaktadır.
+
+4. ÇOCUKLARIN GİZLİLİĞİ
+Uygulama her yaş grubuna hitap edecek şekilde tasarlanmıştır ancak 13 yaş altı çocuklardan bilerek herhangi bir bilgi toplanmaz veya depolanmaz.
+
+5. İLETİŞİM
+Bu Gizlilik Politikası hakkında herhangi bir sorunuz varsa benimle şu adresten iletişime geçebilirsiniz: pisxaloi@gmail.com
